@@ -1,0 +1,15 @@
+{
+  "name": "onit-services-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OniT Services Prototype - React, Node.js, Python FastAPI & SQLite",
+  "scripts": {
+    "seed": "python backend/seed.py",
+    "build": "npm --prefix frontend run build",
+    "start:node": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "http-proxy-middleware": "^3.0.3"
+  }
+}
