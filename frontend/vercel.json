@@ -1,0 +1,5 @@
+{
+  "rewrites":  [
+    {"source": "/api/:path*", "destination": "https://onit-website-1-2.onrender.com/api/:path*"}
+  ]
+}
